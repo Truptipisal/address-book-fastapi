@@ -33,3 +33,4 @@ http://127.0.0.1:8000/docs
 - Nearby search: GET /addresses/nearby?lat=..&lon=..&distance_km=..
 
 The app uses SQLite stored at address_book.db in the project root. Tables are auto-created on startup.
+# address-book-fastapi
